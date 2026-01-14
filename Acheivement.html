@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real Madrid Academy</title>
+    <style>
+        /* --- Styles for the entire page --- */
+        body {
+            margin: 0; /* Remove default margin */
+            height: 100vh; /* Make body take full viewport height */
+            display: flex; /* Use flexbox for centering */
+            flex-direction: column; /* Stack items vertically */
+            justify-content: center; /* Center vertically */
+            align-items: center; /* Center horizontally */
+            text-align: center; /* Center text within elements */
+            color: white; /* Default text color for better contrast on background */
+
+            /* --- Background Image --- */
+            background-image: url('Olj.webp'); /* Your background image */
+            background-repeat: no-repeat; /* Do not repeat the image */
+            background-size: cover; /* Scale to cover the entire area */
+            background-position: center; /* Center the image */
+        }
+
+        /* --- Header Navigation Styles --- */
+        header {
+            width: 100%; /* Header takes full width */
+            background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+            padding: 15px 0;
+            margin-bottom: 20px; /* Space below header */
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.2em;
+            transition: color 0.3s ease; /* Smooth color transition on hover */
+        }
+        nav a:hover {
+            color: #f0f0f0; /* Slightly lighter color on hover */
+            text-decoration: underline;
+        }
+
+        /* --- Main Content Styles --- */
+        h1 {
+            font-size: 3em;
+            margin-top: 0;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Text shadow for better readability */
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* --- List Styles for Alumni --- */
+        ul {
+            list-style: none; /* Remove default bullet points */
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            display: flex; /* Use flexbox for aligning image and text */
+            align-items: center; /* Vertically center items */
+            margin-bottom: 15px; /* Space between list items */
+            background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background for list items */
+            padding: 10px;
+            border-radius: 8px; /* Rounded corners for list items */
+            max-width: 500px; /* Limit width for better readability */
+            margin-left: auto; /* Center the list item block */
+            margin-right: auto; /* Center the list item block */
+        }
+        li img {
+            width: 60px; /* Size of the profile images */
+            height: 60px;
+            border-radius: 50%; /* Make images circular */
+            margin-right: 15px; /* Space between image and text */
+            object-fit: cover; /* Ensure image covers the area without distortion */
+        }
+        li span { /* Style for the text part of the list item */
+            font-size: 1.1em;
+            text-align: left; /* Align text to the left within its container */
+        }
+
+        /* --- Audio Styles --- */
+        audio {
+            margin-top: 30px;
+            width: 50%; /* Adjust audio player width */
+        }
+
+        /* --- Specific element for Uefa Youth League Title --- */
+        .achievement-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 10px;
+            border-radius: 8px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .achievement-item img {
+            width: 60px;
+            height: 60px;
+            margin-right: 15px;
+            object-fit: contain; /* Use contain for trophy image */
+        }
+        .achievement-item span {
+            font-size: 1.1em;
+            text-align: left;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="about.html">About</a>
+            <a href="Acheivement.html">Achievement</a>
+            <a href="Register.html">Register</a>
+        </nav>
+    </header>
+
+
+    <h1>REAL MADRID ACADEMY</h1>
+
+    <!-- Audio Element -->
+    <audio controls autoplay loop> <!-- Added 'controls' to see play/pause buttons -->
+        <source src="ANTHEM.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Achievements Section -->
+    <h2>Achievements</h2>
+    <ul>
+        <li class="achievement-item">
+            <img src="uefa youth.webp" alt="Uefa Youth League Trophy">
+            <span>Uefa Youth League - 2 Titles</span>
+            <img src="qq.webp" alt="Copa Del Rey">
+            <span>Copa Del Rey - 5 titles</span>
+            <img src="OIj.webp" alt="Laliga Youth Championship">
+            <span>Laliga Youth Championship</span>
+        </li>
+    </ul>
+
+    <!-- Notable Alumni Section -->
+    <h2>Notable Alumni</h2>
+    <ul>
+        <li>
+            <img src="raul.webp" alt="Raul Gonzalez">
+            <span>Raul Gonzalez - Former Real Madrid and Spain Player</span>
+        </li>
+        <li>
+            <img src="guti.webp" alt="Guti Hernandez">
+            <span>Guti Hernandez - Former Real Madrid Player</span>
+        </li>
+        <li>
+            <img src="jese.webp" alt="Jese Rodriguez">
+            <span>Jese Rodriguez - Former Real Madrid Forward</span>
+        </li>
+        <li>
+            <img src="hakimi.webp" alt="Achraf Hakimi">
+            <span>Achraf Hakimi - Currently playing for Paris Saint-Germain</span>
+        </li>
+    </ul>
+
+</body>
+</html>

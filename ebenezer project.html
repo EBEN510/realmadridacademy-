@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Real Madrid Academy</title>
+    <style>
+        /* General Body Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4; /* Light grey background for the page */
+            color: #333;
+        }
+
+        /* Navigation Bar Styling */
+        nav {
+            background-color: #000; /* black background */
+            padding: 10px 20px;
+            position: fixed; /* fixes nav bar to top */
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            gap: 20px;
+            z-index: 1000; /* Ensures nav is above other content */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Subtle shadow */
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #ddd; /* Lighter color on hover */
+        }
+
+        /* Main Content Area Styling */
+        main {
+            padding-top: 60px; /* Adjusted padding to account for fixed nav */
+            padding-bottom: 80px; /* Add padding at the bottom for the footer/fixtures */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center content horizontally */
+            text-align: center;
+        }
+
+        /* Academy Title Styling */
+        .academy-title {
+            margin-top: 20px; /* Space below nav */
+            font-size: 2.5em;
+            color: #004d98; /* Real Madrid blue */
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        /* Section Styling (for About, Achievements, Register) */
+        section {
+            width: 80%;
+            max-width: 800px;
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        section h1 {
+            color: #004d98;
+            margin-bottom: 15px;
+        }
+
+        /* Match Fixtures Section Styling */
+        .match-fixtures-section {
+            width: 80%;
+            max-width: 800px;
+            margin-top: 30px; /* Space above the fixtures box */
+            background-color: #ffffff; /* White background for the box */
+            border: 2px solid #004d98; /* Blue border to match branding */
+            border-radius: 10px; /* Rounded corners */
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* More prominent shadow */
+            text-align: left; /* Align text to the left within the box */
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Space between fixture items */
+            margin-bottom: 20px; /* Space below the fixtures box */
+        }
+
+        .match-fixtures-section h2 {
+            text-align: center;
+            color: #004d98;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .fixture-item {
+            display: flex;
+            align-items: center;
+            gap: 20px; /* Space between logo, details */
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #ccc; /* Dashed line between fixtures */
+        }
+
+        .fixture-item:last-child {
+            border-bottom: none; /* No border for the last item */
+            padding-bottom: 0;
+        }
+
+        .team-logo img {
+            width: 60px; /* Size of the logo */
+            height: 60px;
+            object-fit: contain; /* Ensures logo scales correctly */
+            border-radius: 4px; /* Slightly rounded corners for logo */
+        }
+
+        .fixture-details {
+            flex-grow: 1; /* Allows details to take up available space */
+        }
+
+        .fixture-details p {
+            margin: 5px 0; /* Spacing for paragraphs */
+            font-size: 1em;
+        }
+
+        .fixture-time {
+            font-weight: bold;
+            color: #e62020; /* Red, like the Real Madrid accent color */
+            font-size: 1.1em;
+        }
+
+        .fixture-venue {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Footer Styling (Optional - if you want something at the very bottom) */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            font-size: 0.9em;
+            z-index: 999; /* Below nav, but above main content if needed */
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="about.html">About</a>
+        <a href="Acheivement.html">Achievement</a>
+        <a href="Register.html">Register</a>
+        
+    </nav>
+
+    <main>
+        <h1 class="academy-title">REAL MADRID ACADEMY</h1>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Welcome to the official Real Madrid Academy website. We are dedicated to nurturing young talent and fostering a passion for football. Learn more about our history, values, and coaching philosophy.</p>
+        </section>
+
+        <section id="achievement">
+            <h2>Our Achievements</h2>
+            <p>Discover the numerous trophies and accolades our academy teams have earned over the years. We pride ourselves on a legacy of success and continuous development.</p>
+            <!-- Placeholder for achievements with images as discussed before -->
+        </section>
+
+        <section id="register">
+            <h2>Join Us</h2>
+            <p>Ready to become part of the Real Madrid family? Find out how to register for trials and join our elite training programs.</p>
+            <!-- Link to your registration form -->
+            <p><a href="register.html" style="color: #004d98; text-decoration: underline;">Go to Registration Form</a></p>
+        </section>
+
+        <!-- Match Fixtures Section -->
+        <section id="fixtures" class="match-fixtures-section">
+            <h2>Upcoming Match Fixtures</h2>
+
+            <div class="fixture-item">
+                <div class="team-logo">
+                    <!-- Replace 'path/to/your/team_logo.png' with the actual path to your team's logo -->
+                    <img src="barca.webp" alt="Team Logo">
+                </div>
+                <div class="fixture-details">
+                    <p class="fixture-time">Saturday, 25th January - 15:00 CET</p>
+                    <p>Real Madrid Castilla vs. Barcelona B</p>
+                    <p class="fixture-venue">Estadio Alfredo Di Stéfano, Madrid</p>
+                </div>
+            </div>
+
+            <div class="fixture-item">
+                <div class="team-logo">
+                    <!-- Replace with another team's logo -->
+                    <img src="sevilla.webp" alt="Team Logo">
+                </div>
+                <div class="fixture-details">
+                    <p class="fixture-time">Sunday, 1st February 2026 - 19:00 CET</p>
+                    <p>Sevilla U19 vs. Real Madrid U19</p>
+                    <p class="fixture-venue">Ciudad Deportiva de Paterna, Sevilla</p>
+                </div>
+            </div>
+
+            <div class="fixture-item">
+                <div class="team-logo">
+                    <!-- Replace with another team's logo -->
+                    <img src="athle.webp" alt="Team Logo">
+                </div>
+                <div class="fixture-details">
+                    <p class="fixture-time">Sunday, 15th January 2026 - 11:00 CET</p>
+                    <p>Real Madrid U17 vs. Atlético Madrid U17</p>
+                    <p class="fixture-venue">Valdebebas Training Ground, Madrid</p>
+                </div>
+            </div>
+            <!-- Add more fixture items as needed -->
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2023 Real Madrid Academy. All rights reserved.
+    </footer>
+</body>
+</html>

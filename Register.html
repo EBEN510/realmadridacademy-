@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real Madrid Academy - Registration</title>
+    <style>
+        /* General Body Styling */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5; /* Light background */
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center; /* Center the form horizontally */
+            align-items: center; /* Center the form vertically */
+            min-height: 100vh; /* Ensure it takes full viewport height */
+            padding: 20px; /* Add some padding around the form */
+            box-sizing: border-box; /* Include padding in element's total width and height */
+        }
+
+        /* Container for the form */
+        .registration-container {
+            background-color: #e8e5f0;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 700px; /* Max width for the form */
+            text-align: left; /* Align text to the left within the form */
+        }
+
+        .registration-container h1 {
+            text-align: center;
+            color: #004d98; /* Real Madrid blue */
+            margin-bottom: 25px;
+            font-size: 2em;
+            border-bottom: 2px solid #e62020; /* Red accent line */
+            padding-bottom: 10px;
+        }
+
+        /* Styling for form sections */
+        .form-section {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e0e0e0; /* Separator line */
+        }
+
+        .form-section:last-child {
+            border-bottom: none; /* No border for the last section */
+            padding-bottom: 0;
+        }
+
+        .form-section h2 {
+            color: #004d98;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        /* Styling for form groups (label + input) */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group input[type="date"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Include padding in width */
+            font-size: 1em;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="email"]:focus,
+        .form-group input[type="tel"]:focus,
+        .form-group input[type="date"]:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #004d98; /* Highlight on focus */
+            box-shadow: 0 0 5px rgba(0, 77, 152, 0.3);
+        }
+
+        /* Specific styling for gender radio buttons */
+        .gender-options {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .gender-options label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: normal; /* Less emphasis than other labels */
+        }
+        .gender-options input[type="radio"] {
+            width: auto; /* Override width */
+            margin-right: 5px;
+        }
+
+        /* Styling for Agreement checkboxes */
+        .agreement-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .agreement-group input[type="checkbox"] {
+            width: auto;
+            transform: scale(1.1); /* Slightly larger checkbox */
+        }
+
+        /* Styling for the submit button */
+        .submit-button {
+            display: block;
+            width: 100%;
+            padding: 12px 20px;
+            background-color: #e62020; /* Real Madrid red */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            text-align: center;
+        }
+
+        .submit-button:hover {
+            background-color: #c01a1a; /* Darker red on hover */
+            transform: translateY(-2px); /* Slight lift effect */
+        }
+
+        .submit-button:active {
+            transform: translateY(0); /* Reset when clicked */
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .registration-container {
+                padding: 20px;
+            }
+            .gender-options {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <h1>REAL MADRID ACADEMY</h1>
+
+        <form action="#" method="post"> <!-- 'action' and 'method' would be for server-side processing -->
+
+            <div class="form-section">
+                <h2>1. Personal Information</h2>
+                <div class="form-group">
+                    <label for="full_name">Full Name:</label>
+                    <input type="text" id="full_name" name="full_name" required />
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required />
+                </div>
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="gender-options">
+                        <label>
+                            <input type="radio" name="gender" value="male" required /> Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="female" /> Female
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="other" /> Other
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="contact_number">Contact Number:</label>
+                    <input type="tel" id="contact_number" name="contact_number" required placeholder="+1 (XXX) XXX-XXXX" />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@domain.com" />
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>2. Address</h2>
+                <div class="form-group">
+                    <label for="address_street">Street Address:</label>
+                    <input type="text" id="address_street" name="address_street" required />
+                </div>
+                <div class="form-group">
+                    <label for="address_city">City:</label>
+                    <input type="text" id="address_city" name="address_city" required />
+                </div>
+                <div class="form-group">
+                    <label for="address_state">State/Province:</label>
+                    <input type="text" id="address_state" name="address_state" required />
+                </div>
+                <div class="form-group">
+                    <label for="address_postal_code">Postal Code:</label>
+                    <input type="text" id="address_postal_code" name="address_postal_code" required />
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>3. Educational Background</h2>
+                <div class="form-group">
+                    <label for="school_college">Current School/College:</label>
+                    <input type="text" id="school_college" name="school_college" />
+                </div>
+                <div class="form-group">
+                    <label for="grade_level">Grade Level/Year of Study:</label>
+                    <input type="text" id="grade_level" name="grade_level" />
+                </div>
+                <div class="form-group">
+                    <label for="previous_qualifications">Previous Football Experience/Qualifications:</label>
+                    <textarea id="previous_qualifications" name="previous_qualifications" rows="3" placeholder="e.g., Played for [Team Name], Attended [Camp Name]"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>4. Course/Program Interest</h2>
+                <div class="form-group">
+                    <label for="program_interested">Program Interested In:</label>
+                    <select id="program_interested" name="program_interested" required>
+                        <option value="">-- Select a Program --</option>
+                        <option value="youth_development">Youth Development (U10-U14)</option>
+                        <option value="academy_elite">Academy Elite (U15-U18)</option>
+                        <option value="goalkeeper_training">Goalkeeper Training</option>
+                        <option value="striker_camp">Striker Camp</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="preferred_start_date">Preferred Start Date:</label>
+                    <input type="date" id="preferred_start_date" name="preferred_start_date" />
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>5. Parent/Guardian Information (if applicant is under 18)</h2>
+                <div class="form-group">
+                    <label for="parent_guardian_name">Parent/Guardian Full Name:</label>
+                    <input type="text" id="parent_guardian_name" name="parent_guardian_name" />
+                </div>
+                <div class="form-group">
+                    <label for="parent_guardian_contact">Contact Number:</label>
+                    <input type="tel" id="parent_guardian_contact" name="parent_guardian_contact" placeholder="+1 (XXX) XXX-XXXX" />
+                </div>
+                <div class="form-group">
+                    <label for="parent_guardian_email">Email Address:</label>
+                    <input type="email" id="parent_guardian_email" name="parent_guardian_email" placeholder="example@domain.com" />
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>6. Emergency Contact</h2>
+                <div class="form-group">
+                    <label for="emergency_contact_name">Full Name:</label>
+                    <input type="text" id="emergency_contact_name" name="emergency_contact_name" required />
+                </div>
+                <div class="form-group">
+                    <label for="emergency_contact_relationship">Relationship to Applicant:</label>
+                    <input type="text" id="emergency_contact_relationship" name="emergency_contact_relationship" required />
+                </div>
+                <div class="form-group">
+                    <label for="emergency_contact_number">Contact Number:</label>
+                    <input type="tel" id="emergency_contact_number" name="emergency_contact_number" required placeholder="+1 (XXX) XXX-XXXX" />
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>7. Additional Information</h2>
+                <div class="form-group">
+                    <label for="how_heard">How Did You Hear About Us?</label>
+                    <input type="text" id="how_heard" name="how_heard" placeholder="e.g., Friend, Website, Social Media, School" />
+                </div>
+                <div class="form-group">
+                    <label for="special_requirements">Any Special Requirements/Comments:</label>
+                    <textarea id="special_requirements" name="special_requirements" rows="3" placeholder="e.g., Medical conditions, specific training needs"></textarea>
+                </div>
+            </div>
+
+            <div class="form-section agreement-group">
+                <h2>8. Agreement</h2>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="terms_agreement" required />
+                        I agree to the terms and conditions of the academy.
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="privacy_consent" required />
+                        I consent to the processing of my personal data as per the academy’s privacy policy.
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-button">Submit Registration</button>
+
+        </form>
+    </div>
+</body>
+</html>

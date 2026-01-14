@@ -1,0 +1,150 @@
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Main Page</title>
+
+
+    <style>
+        body {
+            background-color: #f0f0f0; /* Change this to your desired background color */
+            background-image: url('your-background-image.jpg'); /* Change this to your background image path */
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #007BFF;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ebenezer Senyo University</h1>
+    <a href="mysite2.html">To my Personal page</a>
+    <nav>
+        <a href="application.html">Apply Now</a>
+    </nav>
+    
+</body>
+</html>
+
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Application Form</title>
+    <style>
+        body {
+            background-color: #f0f0f0; 
+            background-image:url("gctu-logo-story-768x461.jpg");
+            background-position: center;
+            
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background:white;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color: #f0f0f0;">University Application Form</h2>
+    <form action="#" method="post">
+        <h3>Personal Information</h3>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <h3>Parent Information</h3>
+        <label for="parentName">Parent/Guardian Name:</label>
+        <input type="text" id="parentName" name="parentName" required>
+
+        <label for="parentContact">Parent/Guardian Contact:</label>
+        <input type="tel" id="parentContact" name="parentContact" required>
+
+        <h3>Academic History</h3>
+        <label for="wassceResults">WASSCE Results:</label>
+        <input type="text" id="wassceResults" name="wassceResults" placeholder="Enter results" required>
+
+        <h3>Course Selection</h3>
+        <label for="course">Choose Course:</label>
+        <select id="course" name="course" required>
+            <option value="computerScience">Computer Science</option>
+            <option value="businessAdmin">Business Administration</option>
+            <option value="engineering">Engineering</option>
+            <!-- Add more options as needed -->
+        </select>
+
+        <label for="level">Level:</label>
+        <select id="level" name="level" required>
+            <option value="undergraduate">Undergraduate</option>
+            <option value="postgraduate">Postgraduate</option>
+        </select>
+
+        <label for="campus">Campus:</label>
+        <select id="campus" name="campus" required>
+            <option value="mainCampus">Main Campus</option>
+            <option value="satelliteCampus">Satellite Campus</option>
+        </select>
+
+        <label for="session">Session:</label>
+        <input typetext="text" id="session" name="session" required>
+
+        <h3>Financial Information</h3>
+        <label for="financialAid">Do you require financial aid?</label>
+        <select id="financialAid" name="financialAid" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+
+        <button type="submit">Submit Application</button>
+    </form>
+</body>
+</html>
+            
